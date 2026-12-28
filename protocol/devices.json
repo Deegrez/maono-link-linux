@@ -1,0 +1,219 @@
+[
+  {
+    "vid_pid": "352f:0100",
+    "model": "PD400X",
+    "settings": 6,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0101",
+    "model": "DM30",
+    "settings": 12,
+    "native_noise": true,
+    "native_eq_editor": true
+  },
+  {
+    "vid_pid": "352f:0104",
+    "model": "PD200X",
+    "settings": 10,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0106",
+    "model": "DM30 RGB",
+    "settings": 10,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0401",
+    "model": "Wave T5 · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0402",
+    "model": "Wave T5 · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0403",
+    "model": "Wave T5 · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0407",
+    "model": "Wave T1 mini · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0408",
+    "model": "Wave T1 mini · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0409",
+    "model": "Wave T1 · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:040a",
+    "model": "Wave T1 · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:040b",
+    "model": "Wave T1 · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:040e",
+    "model": "PD200W / T1 Plus · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:040f",
+    "model": "PD200W / T1 Plus · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0410",
+    "model": "PD200W / T1 Plus · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0411",
+    "model": "PD200W",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0412",
+    "model": "DM40 Live",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0413",
+    "model": "DM40 Live",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0414",
+    "model": "PD100W / T1 Plus · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0415",
+    "model": "PD100W / T1 Plus · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0416",
+    "model": "PD100W / T1 Plus · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0417",
+    "model": "PD100W",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0418",
+    "model": "Wave T1 Mini Pro",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0419",
+    "model": "Wave T1 Mini Pro · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:041a",
+    "model": "DGM20W / T1 Plus · USB-C",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:041b",
+    "model": "DGM20W / T1 Plus · Lightning",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:041c",
+    "model": "DGM20W / T1 Plus · Camera",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:041d",
+    "model": "DGM20W",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0420",
+    "model": "DM40 Live",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0421",
+    "model": "DM40 Live",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  },
+  {
+    "vid_pid": "352f:0422",
+    "model": "DM40 Live",
+    "settings": 0,
+    "native_noise": false,
+    "native_eq_editor": false
+  }
+]

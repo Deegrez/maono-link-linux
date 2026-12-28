@@ -1,0 +1,5 @@
+set -e
+export TMPDIR=$PWD/tmp
+L=dist/usr/lib/maono-link-linux
+g++ -O3 -std=c++17 -fPIC -shared dsp.cpp -o $L/voice.so -L$L -l:libspeexdsp.so.1 -Wl,-rpath,'$ORIGIN' -Wl,-soname,voice.so
+g++ -O2 -std=c++17 main.cpp -o dist/usr/bin/maono-link-linux -L$L -l:voice.so -Wl,-rpath,'$ORIGIN/../lib/maono-link-linux' -l:libpipewire-0.3.so.0 -l:libgtk-3.so.0 -l:libgdk-3.so.0 -l:libglib-2.0.so.0 -l:libgobject-2.0.so.0 -l:libpulse-simple.so.0 -l:libX11.so.6 -l:libcairo.so.2 -pthread

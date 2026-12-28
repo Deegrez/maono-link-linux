@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Maono Link Linux
+Comment=Microphone settings, voice processing and calibration
+Exec=/usr/bin/maono-link-linux
+Icon=maono-link-linux
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=Maono;DM30;PD400X;PD200X;USB;PipeWire;voice;microphone;

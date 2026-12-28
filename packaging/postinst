@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+[ "$1" = configure ] || exit 0
+command -v udevadm >/dev/null || exit 0
+[ -S /run/udev/control ] || exit 0
+udevadm control --reload-rules || exit 0
+for h in /sys/class/hidraw/hidraw*; do
+    [ -r "$h/device/uevent" ] || continue
+    if grep -Eiq '^HID_ID=0003:0000352F:0000010[0146]$' "$h/device/uevent"; then
+        udevadm trigger --action=change --settle "$h" || echo "Reconnect the Maono device to apply the udev rule." >&2
+    fi
+done
+exit 0

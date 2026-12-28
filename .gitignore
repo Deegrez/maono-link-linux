@@ -1,0 +1,10 @@
+/release/
+/src/dist/
+/src/tmp/
+/src/tests
+/src/noise_test
+/src/check
+/src/graph
+/src/tray_test
+/src/sheet_test
+__pycache__/
