@@ -1,0 +1,38 @@
+name: Publish Maono Link Linux 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v1.0.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'Deegrez/maono-link-linux'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the original binaries and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Deegrez/maono-link-linux
+          TARGET: 44704e77b0891428a6a73c68e5f7898440103a6e
+        run: |
+          set -euo pipefail
+          deb=maono-link-linux_1.0.0_amd64.deb
+          image=Maono-Link-Linux-1.0.0-x86_64.AppImage
+          for asset in "$deb" "$image" SHA256SUMS; do
+            gh api "repos/$GH_REPO/contents/downloads/1.0.0/$asset?ref=$TARGET" -H 'Accept: application/vnd.github.raw+json' > "$asset"
+          done
+          sha256sum "$deb" "$image" | diff - SHA256SUMS
+          gh release create v1.0.0 "$deb" "$image" SHA256SUMS --target "$TARGET" \
+            --title "Maono Link Linux 1.0.0" --notes-file - <<'NOTES'
+          Independent Linux controller for the Maono DM30 RGB. All supported features were tested by the project owner on USB ID `352f:0101` with firmware 1.2.9 and DSP 7.2.0.
+
+          - Hardware noise reduction, seven-band EQ, compressor, limiter, Tone and RGB controls
+          - Optional PipeWire processing, custom profiles and a voice test
+          - Linux x86-64 with glibc 2.38 or newer and compatible desktop libraries
+
+          Choose the **DEB** for Debian, Ubuntu or Linux Mint. The experimental **AppImage** requires compatible host libraries and may need a separate udev rule. Verify your download with **SHA256SUMS**.
+
+          [Installation and compatibility](https://github.com/Deegrez/maono-link-linux#install) · [USB HID protocol](https://github.com/Deegrez/maono-link-linux/blob/main/docs/protocol.md)
+          NOTES
