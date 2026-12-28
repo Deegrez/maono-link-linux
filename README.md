@@ -8,15 +8,16 @@ An independent Linux desktop controller for Maono USB microphones. Adjust microp
 
 ## Which microphones work?
 
-The project owner tested and verified all supported features on a **Maono DM30 RGB** (`352f:0101`) running firmware 1.2.9 and DSP 7.2.0 on Linux Mint. Check your USB ID with `lsusb -d 352f:` because the same retail name appears under different IDs.
+Run `lsusb -d 352f:` to check your USB ID. The tested microphone appears as `352f:0101 DM30 USB Microphone` on Linux Mint (firmware 1.2.9, DSP 7.2.0).
 
 | USB ID | Microphone | Evidence and scope |
 |---|---|---|
 | `352f:0101` | **Maono DM30 RGB** | **Fully tested.** Tone, seven-band hardware EQ, compressor, limiter, hardware noise reduction, RGB lighting, audio controls and PC post-processing. |
-| `352f:0106` | DM30 RGB variant | **Expected, untested.** Tone, base gain, compressor, limiter, lighting and legacy EQ selection. No seven-band editor or hardware noise switch enabled. |
-| `352f:0104` | PD200X | **Expected, untested.** Same control groups as 0106 with a different lighting range. |
+| `352f:0104` | PD200X | **Expected, untested.** Tone, base gain, compressor, limiter, lighting and legacy EQ selection. |
 | `352f:0100` | PD400X | **Expected, untested.** Tone, base gain, compressor and limiter. No lighting or hardware EQ editor in this client. |
 | [27 further IDs](docs/devices.md) | Wave receivers, PD wireless, DGM20W, DM40 Live and others | **Identification only.** No model-specific HID writes. PC filters require a working capture source. |
+
+**Additional USB ID.** The client also has an untested control mapping for `352f:0106`. Its retail model is unconfirmed.
 
 Testing another model or USB ID? Please report your USB ID, firmware, distro, and which controls survived a fresh read. Remove serial numbers and personal paths before sharing diagnostics.
 
