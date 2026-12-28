@@ -21,7 +21,7 @@ jobs:
           deb=maono-link-linux_1.0.0_amd64.deb
           image=Maono-Link-Linux-1.0.0-x86_64.AppImage
           for asset in "$deb" "$image" SHA256SUMS; do
-            gh api "repos/$GH_REPO/contents/downloads/1.0.0/$asset?ref=$TARGET" -H 'Accept: application/vnd.github.raw+json' > "$asset"
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$TARGET/downloads/1.0.0/$asset" -o "$asset"
           done
           sha256sum "$deb" "$image" | diff - SHA256SUMS
           gh release create v1.0.0 "$deb" "$image" SHA256SUMS --target "$TARGET" \
