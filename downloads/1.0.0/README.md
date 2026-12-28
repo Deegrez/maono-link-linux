@@ -5,4 +5,4 @@
 - [SHA256SUMS](SHA256SUMS)
 - [HID access rule](../../packaging/70-maono-link-linux.rules)
 
-Both builds require glibc 2.38+ and the libraries listed in the [installation instructions](../../README.md). Only the DEB installs the udev rule. The AppImage locates the bundled audio plugin relative to its executable. Both packages passed offline preview and packet checks. Physical testing covers selected DM30 controls on USB 352f:0101.
+Both builds require glibc 2.38+ and the libraries listed in the [installation instructions](../../README.md). Only the DEB installs the udev rule. The AppImage locates the bundled audio plugin relative to its executable. Both packages passed offline preview and packet checks. The project owner verified all supported features on a Maono DM30 RGB (USB ID 352f:0101).

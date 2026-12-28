@@ -6,7 +6,7 @@ This document describes the client in this repository. Evidence comes from devic
 
 USB Audio carries samples. ALSA exposes gain, playback and mute. Vendor HID carries separate controls. Resolve the capture card to its USB parent in sysfs and match the hidraw device to that parent. Recheck the VID, PID, report descriptor and path after opening. Ignore stale replies on reconnect. Never assume hidraw0.
 
-On the observed DM30, interface 03 exposes usage page 0xFF01. ID 0x4B carries 63 bytes plus the ID, both input and output. ID 0x54 has ten payload bytes. ID 1 handles consumer controls. The following format applies only to the 0x4B path. See [models.h](../src/models.h) for matching and readback.
+On the observed DM30 RGB, interface 03 exposes usage page 0xFF01. ID 0x4B carries 63 bytes plus the ID, both input and output. ID 0x54 has ten payload bytes. ID 1 handles consumer controls. The following format applies only to the 0x4B path. See [models.h](../src/models.h) for matching and readback.
 
 | Offset | Bytes | Meaning |
 |---|---|---|
@@ -29,7 +29,7 @@ For a 64-byte report p, require odd L in 7…63. Compute `(-sum(p[1:L-1])) & 655
 
 The client polls at 25 ms intervals with a 420 ms deadline per query. A normal write checks the previously displayed value, waits 80 ms, writes 64 bytes, waits 120 ms and reads again. These are implementation timings. Stop on unknown values, changed device identity, a stale snapshot or mismatched readback. A successful write syscall alone does not confirm the value.
 
-## DM30 352f:0101 register map
+## DM30 RGB 352f:0101 register map
 
 Addresses below are hexadecimal. Each address represents one word.
 

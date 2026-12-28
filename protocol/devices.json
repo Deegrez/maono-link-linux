@@ -8,7 +8,7 @@
   },
   {
     "vid_pid": "352f:0101",
-    "model": "DM30",
+    "model": "DM30 RGB",
     "settings": 12,
     "native_noise": true,
     "native_eq_editor": true
